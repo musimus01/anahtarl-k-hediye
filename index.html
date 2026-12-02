@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bizim Fotoğraflarımız ❤️</title>
+<style>
+:root{--bg:#120d12;--pink:#ff8eae;--cream:#fff3f5;--muted:#cbb8c2}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(circle at 50% -10%,#57253e 0,transparent 42%),var(--bg);color:var(--cream);font-family:Georgia,'Times New Roman',serif}
+main{width:min(1050px,92%);margin:auto;padding:38px 0 55px}
+header{text-align:center;padding:28px 10px 35px}
+.eyebrow{font:600 11px Arial,sans-serif;letter-spacing:4px;text-transform:uppercase;color:var(--pink)}
+h1{font-size:clamp(38px,8vw,68px);font-weight:400;margin:14px 0 9px}
+h1 span{color:var(--pink);font-style:italic}
+.subtitle{color:var(--muted);font:14px Arial,sans-serif;letter-spacing:.4px}
+.heart{font-size:25px;color:var(--pink);margin-top:20px}
+.section-title{text-align:center;margin:0 0 22px}
+.section-title h2{font-size:29px;font-weight:400;margin:0 0 7px}
+.section-title p{color:var(--muted);font:13px Arial,sans-serif;margin:0}
+.gallery{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.photo{aspect-ratio:4/5;border-radius:14px;overflow:hidden;position:relative;background:linear-gradient(145deg,#382332,#21151f);border:1px solid #684052}
+.photo img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .45s}
+.photo:hover img{transform:scale(1.045)}
+.photo .placeholder{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:9px;color:#d8a9bb;font:12px Arial,sans-serif;letter-spacing:1px}
+.photo .placeholder b{font-size:30px;font-weight:400;color:var(--pink)}
+.photo img:not([src=""])+.placeholder{display:none}
+.photo label{position:absolute;bottom:0;left:0;right:0;padding:27px 10px 11px;background:linear-gradient(transparent,rgba(16,8,14,.82));font:12px Arial,sans-serif;color:#fff;text-align:center}
+footer{text-align:center;color:#a98c9a;font:12px Arial,sans-serif;padding-top:32px}
+footer span{color:var(--pink)}
+@media(max-width:760px){.gallery{grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}}
+@media(max-width:480px){main{width:94%;padding-top:20px}.gallery{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.photo{border-radius:11px}.section-title h2{font-size:25px}}
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <div class="eyebrow">Sadece ikimize özel</div>
+    <h1>Bizim <span>Hikâyemiz</span></h1>
+    <div class="subtitle">Birlikte biriktirdiğimiz güzel anılar. ❤️</div>
+    <div class="heart">♥</div>
+  </header>
+
+  <section>
+    <div class="section-title">
+      <h2>Fotoğraf Galerimiz</h2>
+      <p>Her fotoğrafta ayrı bir anı, her anıda sen varsın.</p>
+    </div>
+    <div class="gallery">
+      <div class="photo">
+        <img src="" alt="Anımız 1" loading="lazy">
+        <div class="placeholder"><b>♡</b>FOTOĞRAF 01</div>
+        <label>Anımız #1</label>
+      </div>
+      <div class="photo">
+        <img src="" alt="Anımız 2" loading="lazy">
+        <div class="placeholder"><b>♡</b>FOTOĞRAF 02</div>
+        <label>Anımız #2</label>
+      </div>
+      <div class="photo">
+        <img src="" alt="Anımız 3" loading="lazy">
+        <div class="placeholder"><b>♡</b>FOTOĞRAF 03</div>
+        <label>Anımız #3</label>
+      </div>
+      <div class="photo">
+        <img src="" alt="Anımız 4" loading="lazy">
+        <div class="placeholder"><b>♡</b>FOTOĞRAF 04</div>
+        <label>Anımız #4</label>
+      </div>
+      <div class="photo">
+        <img src="" alt="Anımız 5" loading="lazy">
+        <div class="placeholder"><b>♡</b>FOTOĞRAF 05</div>
+        <label>Anımız #5</label>
+      </div>
+      <div class="photo">
+        <img src="" alt="Anımız 6" loading="lazy">
+        <div class="placeholder"><b>♡</b>FOTOĞRAF 06</div>
+        <label>Anımız #6</label>
+      </div>
+      <div class="photo">
+        <img src="" alt="Anımız 7" loading="lazy">
+        <div class="placeholder"><b>♡</b>FOTOĞRAF 07</div>
+        <label>Anımız #7</label>
+      </div>
+      <div class="photo">
+        <img src="" alt="Anımız 8" loading="lazy">
+        <div class="placeholder"><b>♡</b>FOTOĞRAF 08</div>
+        <label>Anımız #8</label>
+      </div>
+      <div class="photo">
+        <img src="" alt="Anımız 9" loading="lazy">
+        <div class="placeholder"><b>♡</b>FOTOĞRAF 09</div>
+        <label>Anımız #9</label>
+      </div>
+      <div class="photo">
+        <img src="" alt="Anımız 10" loading="lazy">
+        <div class="placeholder"><b>♡</b>FOTOĞRAF 10</div>
+        <label>Anımız #10</label>
+      </div>
+      <div class="photo">
+        <img src="" alt="Anımız 11" loading="lazy">
+        <div class="placeholder"><b>♡</b>FOTOĞRAF 11</div>
+        <label>Anımız #11</label>
+      </div>
+      <div class="photo">
+        <img src="" alt="Anımız 12" loading="lazy">
+        <div class="placeholder"><b>♡</b>FOTOĞRAF 12</div>
+        <label>Anımız #12</label>
+      </div>
+      <div class="photo">
+        <img src="" alt="Anımız 13" loading="lazy">
+        <div class="placeholder"><b>♡</b>FOTOĞRAF 13</div>
+        <label>Anımız #13</label>
+      </div>
+      <div class="photo">
+        <img src="" alt="Anımız 14" loading="lazy">
+        <div class="placeholder"><b>♡</b>FOTOĞRAF 14</div>
+        <label>Anımız #14</label>
+      </div>
+      <div class="photo">
+        <img src="" alt="Anımız 15" loading="lazy">
+        <div class="placeholder"><b>♡</b>FOTOĞRAF 15</div>
+        <label>Anımız #15</label>
+      </div>
+      <div class="photo">
+        <img src="" alt="Anımız 16" loading="lazy">
+        <div class="placeholder"><b>♡</b>FOTOĞRAF 16</div>
+        <label>Anımız #16</label>
+      </div>
+      <div class="photo">
+        <img src="" alt="Anımız 17" loading="lazy">
+        <div class="placeholder"><b>♡</b>FOTOĞRAF 17</div>
+        <label>Anımız #17</label>
+      </div>
+      <div class="photo">
+        <img src="" alt="Anımız 18" loading="lazy">
+        <div class="placeholder"><b>♡</b>FOTOĞRAF 18</div>
+        <label>Anımız #18</label>
+      </div>
+      <div class="photo">
+        <img src="" alt="Anımız 19" loading="lazy">
+        <div class="placeholder"><b>♡</b>FOTOĞRAF 19</div>
+        <label>Anımız #19</label>
+      </div>
+      <div class="photo">
+        <img src="" alt="Anımız 20" loading="lazy">
+        <div class="placeholder"><b>♡</b>FOTOĞRAF 20</div>
+        <label>Anımız #20</label>
+      </div>
+      <div class="photo">
+        <img src="" alt="Anımız 21" loading="lazy">
+        <div class="placeholder"><b>♡</b>FOTOĞRAF 21</div>
+        <label>Anımız #21</label>
+      </div>
+      <div class="photo">
+        <img src="" alt="Anımız 22" loading="lazy">
+        <div class="placeholder"><b>♡</b>FOTOĞRAF 22</div>
+        <label>Anımız #22</label>
+      </div>
+      <div class="photo">
+        <img src="" alt="Anımız 23" loading="lazy">
+        <div class="placeholder"><b>♡</b>FOTOĞRAF 23</div>
+        <label>Anımız #23</label>
+      </div>
+      <div class="photo">
+        <img src="" alt="Anımız 24" loading="lazy">
+        <div class="placeholder"><b>♡</b>FOTOĞRAF 24</div>
+        <label>Anımız #24</label>
+      </div>
+      <div class="photo">
+        <img src="" alt="Anımız 25" loading="lazy">
+        <div class="placeholder"><b>♡</b>FOTOĞRAF 25</div>
+        <label>Anımız #25</label>
+      </div>
+      <div class="photo">
+        <img src="" alt="Anımız 26" loading="lazy">
+        <div class="placeholder"><b>♡</b>FOTOĞRAF 26</div>
+        <label>Anımız #26</label>
+      </div>
+      <div class="photo">
+        <img src="" alt="Anımız 27" loading="lazy">
+        <div class="placeholder"><b>♡</b>FOTOĞRAF 27</div>
+        <label>Anımız #27</label>
+      </div>
+      <div class="photo">
+        <img src="" alt="Anımız 28" loading="lazy">
+        <div class="placeholder"><b>♡</b>FOTOĞRAF 28</div>
+        <label>Anımız #28</label>
+      </div>
+      <div class="photo">
+        <img src="" alt="Anımız 29" loading="lazy">
+        <div class="placeholder"><b>♡</b>FOTOĞRAF 29</div>
+        <label>Anımız #29</label>
+      </div>
+      <div class="photo">
+        <img src="" alt="Anımız 30" loading="lazy">
+        <div class="placeholder"><b>♡</b>FOTOĞRAF 30</div>
+        <label>Anımız #30</label>
+      </div>
+    </div>
+  </section>
+  <footer>Sevgiyle hazırlandı <span>♥</span></footer>
+</main>
+</body>
+</html>
